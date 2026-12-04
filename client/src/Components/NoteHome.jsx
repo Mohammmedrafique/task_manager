@@ -17,7 +17,7 @@ const NoteHome = () => {
       <header className="relative w-full  min-h-[100dvh] overflow-hidden">
         <img
           src={top}
-          alt="Background Image"
+          alt="Workspace desk backdrop"
           className="object-cover w-full filter min-h-[100dvh] brightness-80 h-64"
         />
         <div className="absolute inset-0 flex flex-col justify-center items-center text-center text-white bg-black bg-opacity-50">

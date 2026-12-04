@@ -1,11 +1,7 @@
 {
-  "name": "cypress-example-rct-211-b20-e1-usereducer",
+  "name": "task-manager-client",
   "version": "0.1.0",
   "private": true,
-  "engines": {
-    "npm": ">=8.0.0 <9.0.0",
-    "node": "16.16.0"
-  },
   "dependencies": {
     "@headlessui/react": "^1.7.18",
     "@heroicons/react": "^2.1.3",
